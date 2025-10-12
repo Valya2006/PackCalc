@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="style.css">
+	<script defer  type="module" src="script.js"></script>
+	<title>PackCalc</title>
+</head>
+<body>
+	<div class="calculator">
+		<div class="calculator-header">
+			<h1>PackCalc</h1>
+			<p>Точный расчет для вашего производства</p>
+		</div>
+		<!--Панель для блока коробок-->
+		<div id="box" class="calc-panel">
+			<div class="input-group">
+				<label class="input-label">Кол-во банок в коробке</label>
+				<input type="number" value="16" class="pallets-input" data-key="banksInBox">
+			</div>
+			<div class="input-group">
+				<label class="input-label">Кол-во коробок в поддоне</label>
+				<input type="number" value="30" class="pallets-input" data-key="boxesInPallet">
+			</div>
+			<div class="input-group">
+				<label class="input-label">Кол-во пустых банок в упаковке</label>
+				<input type="number" value="90" class="pallets-input" data-key="banksInPackage">
+			</div>
+			<div class="input-group">
+				<label class="input-label">Кол-во коробок</label>
+				<input type="number" value="0" class="pallets-input" data-key="inputBoxes">
+			</div>
+			<button class="calculate-btn">Рассчитать</button>
+			<div class="result">
+				<h4>Результат</h4>
+				<div class="result-item">
+					<span class="result-label">Кол-во поддонов:</span>
+					<span class="result-value" data-value="palets">-</span>
+				</div>
+				<div class="result-item">
+					<span class="result-label">Кол-во упаковок:</span>
+					<span class="result-value" data-value="package">-</span>
+				</div>
+				<div class="result-item">
+					<span class="result-label">Кол-во банок:</span>
+					<span class="result-value" data-value="banks">-</span>
+				</div>
+			</div>
+		</div>
+	</div>
+</body>
+</html>
